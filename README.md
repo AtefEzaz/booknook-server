@@ -251,7 +251,7 @@ booknook-server/
 
 ## Author
 
-**Atef Akbar Ezaz**, Full-Stack Developer
+**Md. Atef Akbar Ezaz**, Full-Stack Developer
 
 Portfolio: https://atef-akbar-ezaz.vercel.app
 
