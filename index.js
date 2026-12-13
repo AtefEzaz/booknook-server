@@ -270,3 +270,14 @@ app.delete("/borrows/:id", verifyJwt, async (req, res) => {
     );
   res.json({ message: "Book returned." });
 });
+
+app.use((err, req, res, next) => {
+  console.error(err);
+  res.status(500).json({ message: "Server error. Please try again." });
+});
+
+const PORT = process.env.PORT || 5000;
+if (!process.env.VERCEL)
+  app.listen(PORT, () => console.log(`API on http://localhost:${PORT}`));
+
+export default app;
