@@ -5,7 +5,7 @@
 **The Express and MongoDB server behind BookNook, a small online library.**
 
 [![Live API](https://img.shields.io/badge/Live%20API-Online-2f4a3c?style=for-the-badge)](https://booknook-server-orpin.vercel.app)
-[![Client](https://img.shields.io/badge/Client-Live%20Site-7a2e2a?style=for-the-badge)](https://YOUR-CLIENT-URL.vercel.app)
+[![Client](https://img.shields.io/badge/Client-Live%20Site-7a2e2a?style=for-the-badge)](https://booknook-client-xi-vert.vercel.app)
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=white)
